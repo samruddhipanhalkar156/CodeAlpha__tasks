@@ -1,0 +1,16 @@
+# Core dependencies
+streamlit==1.27.2
+pandas==2.0.3
+numpy==1.23.5
+
+# Machine learning
+scikit-learn==1.2.2
+xgboost==1.7.6
+joblib==1.3.2   # for saving/loading pickle files
+
+# Visualization
+matplotlib==3.7.1
+seaborn==0.12.2
+
+# Excel support
+openpyxl==3.1.2
